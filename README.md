@@ -19,6 +19,19 @@ This project evaluates character-aware models (CANINE) against subword models (R
    pip install -r requirements.txt
    ```
 
+
+## Results
+
+The following plots demonstrate the robustness of Character-Aware models (CANINE) compared to Subword models (RoBERTa, SBERT) under various typo attacks.
+
+### Retrieval Accuracy (R@1)
+![Retrieval Accuracy](plots/r1_by_attack.png)
+*Figure 1: Top-1 Retrieval Accuracy across different attack types and intensities.*
+
+### Cosine Similarity Stability
+![Cosine Similarity](plots/cosine_by_attack.png)
+*Figure 2: Pairwise Cosine Similarity between clean and attacked text embeddings.*
+
 ## Usage
 Run the demo:
 ```bash
